@@ -1,50 +1,59 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&random=false&width=600&height=100&lines=%3C+JO%C3%83O+COELHO+%2F%3E;%3E+SYSTEM+ONLINE" alt="João Coelho | System Online" />
-</div>
+<h1 align="center">João Coelho</h1>
 
-<hr>
+<p align="center">
+  <code>$ whoami → AI engineer · LLM agents &amp; RL · full-stack · Braga, Portugal</code>
+  <br><br>
+  <a href="https://joaocoelho.dev">joaocoelho.dev</a> · <a href="mailto:me@joaocoelho.dev">me@joaocoelho.dev</a> · <a href="https://www.linkedin.com/in/joaocoelho03">LinkedIn</a>
+</p>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=24&duration=1000&pause=1000&repeat=false&color=00FF41&center=true&vCenter=true&width=600&height=60&lines=About+Me" alt="About Me Typing SVG" />
-  </a>
-</div>
+<p align="center">
+  <img alt="Thin divider with a blinking terminal cursor" src="assets/divider.svg" width="600">
+</p>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=18&duration=700&pause=100&color=00FF41&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=180&lines=NAME%3A+Jo%C3%A3o+Coelho;STATUS%3A+Second-year+Master's+Student+%7C+Software+Engineer;LOCATION%3A+University+of+Minho%2C+Braga%2C+Portugal;FOCUS%3A+Elixir+and+Phoenix+Framework;INTERESTS%3A+AI%2C+Video+Games%2C+Music" alt="About Me Info Typing SVG" />
-  </a>
-</div>
+I recently finished my Master's in Software Engineering at the University of Minho. I've also done plenty of full-stack work, so I'm happy building the whole product, from the model to the UI. Open to AI engineering roles.
 
-<hr>
+### Currently
 
+```python
+currently = {
+    "building": "multi-agent systems for industrial settings",
+    "learning": "post-training and fine-tuning",
+    "off_hours": "Rocket League",
+}
+```
 
-| [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00FF2B&center=true&vCenter=true&repeat=false&random=false&width=300&lines=Languages)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00FF2B&center=true&vCenter=true&repeat=false&random=false&width=300&lines=Frameworks)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00FF2B&center=true&vCenter=true&repeat=false&random=false&width=300&lines=Tools)](https://git.io/typing-svg) |
-| ----- | ---- | ---- |
-| <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elixir/elixir-original.svg" title="Elixir" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="40" height="40"/></div> | <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phoenix/phoenix-original.svg" title="Phoenix" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" title="Vue.js" width="40" height="40"/></div> | <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub" width="40" height="40"/></div> |
-| <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="40" height="40"/></div> | <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" title="Flask" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" width="40" height="40"/></div> | <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" title="Docker" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bun/bun-original.svg" title="Bun" width="40" height="40"/></div> |
-| <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" title="HTML5" width="40" height="40"/></div> | <div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" width="40" height="40"/></div> |<div align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VsCode" width="40" height="40"/></div>|
+<!--
+### Featured projects
 
+- **[Project name](https://github.com/JoaoCoelho2003/repo-name)**: one line on what it does and what it's built with.
+- **[Project name](https://github.com/JoaoCoelho2003/repo-name)**: one line on what it does and what it's built with.
+- **[Project name](https://github.com/JoaoCoelho2003/repo-name)**: one line on what it does and what it's built with.
+-->
 
+### Stack
 
-<hr>
+<p>
+  <sub><b>AI / ML</b></sub>
+  <br>
+  <img alt="Python" src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24292f?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-24292f?style=flat-square&logo=langchain&logoColor=white">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-24292f?style=flat-square&logo=langgraph&logoColor=white">
+  <img alt="MCP (Model Context Protocol)" src="https://img.shields.io/badge/MCP-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white">
+  <img alt="Reinforcement Learning" src="https://img.shields.io/badge/Reinforcement%20Learning-24292f?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjEgMTJhOSA5IDAgMCAxLTE1LjQgNi40Ii8%2BPHBhdGggZD0iTTMgMTJhOSA5IDAgMCAxIDE1LjQtNi40Ii8%2BPHBhdGggZD0iTTE4LjUgMnY0aC00Ii8%2BPHBhdGggZD0iTTUuNSAyMnYtNGg0Ii8%2BPC9zdmc%2B&logoColor=white">
+</p>
 
-<div style="display: flex; flex-direction: column; gap: 20px; margin: 20px 0;">
-  <div style="border: 1px solid #00FF41; border-radius: 5px; padding: 10px; background-color: rgba(0, 0, 0, 0.8);">
-    <img src="https://github-readme-stats.vercel.app/api?username=JoaoCoelho2003&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=00DD3B" style="width: 100%;" />
-  </div>
-</div>
-
-
-
-
-<hr>
-
-<div align="center">
-  
-[![joaocoelho.dev](https://img.shields.io/badge/joaocoelho.dev-000000?style=for-the-badge)](https://joaocoelho.dev)
-[![Gmail](https://img.shields.io/badge/Email-41454a?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:me@joaocoelho.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/joaocoelho03)
-
-</div>
-
+<p>
+  <sub><b>FULL-STACK</b></sub>
+  <br>
+  <img alt="Elixir" src="https://img.shields.io/badge/Elixir-24292f?style=flat-square&logo=elixir&logoColor=white">
+  <img alt="Phoenix" src="https://img.shields.io/badge/Phoenix-24292f?style=flat-square&logo=phoenixframework&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-24292f?style=flat-square&logo=vuedotjs&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-24292f?style=flat-square&logo=flask&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Bun" src="https://img.shields.io/badge/Bun-24292f?style=flat-square&logo=bun&logoColor=white">
+</p>
